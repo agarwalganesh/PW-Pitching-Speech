@@ -1,0 +1,2392 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Alakh Pandey Sir (Founder & Super Admin)",
+      "email": "alakh@pw.live",
+      "role": "super_admin",
+      "department_id": "dept-engineering",
+      "phone": "+91 98123 45678",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-dept-head",
+      "name": "Rajwant Singh Sir (JEE Admissions Head)",
+      "email": "rajwant@pw.live",
+      "role": "dept_head",
+      "department_id": "dept-engineering",
+      "phone": "+91 98234 56789",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-counselor",
+      "name": "Priya Sharma (Senior PW Admissions Counselor)",
+      "email": "counselor@pw.live",
+      "role": "counselor",
+      "department_id": "dept-medical",
+      "phone": "+91 98345 67890",
+      "avatar_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-coun-1",
+      "name": "Alakh Pandey Sir",
+      "email": "alakh.pandey@pw.live",
+      "role": "counselor",
+      "department_id": "dept-engineering",
+      "phone": "+91 98123 00000",
+      "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alakh Pandey Sir",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-coun-2",
+      "name": "Rajwant Singh Sir (Senior Academic Counselor)",
+      "email": "rajwant.singh@pw.live",
+      "role": "counselor",
+      "department_id": "dept-engineering",
+      "phone": "+91 98123 00000",
+      "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rajwant Singh Sir (Senior Academic Counselor)",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-coun-3",
+      "name": "Dr. Manish Dubey (NEET Admissions Head)",
+      "email": "manish.dubey@pw.live",
+      "role": "counselor",
+      "department_id": "dept-medical",
+      "phone": "+91 98123 00000",
+      "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Dr. Manish Dubey (NEET Admissions Head)",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-coun-4",
+      "name": "Sumit Rewri Sir (OnlyIAS Admissions Head)",
+      "email": "sumit.rewri@pw.live",
+      "role": "counselor",
+      "department_id": "dept-civil-services",
+      "phone": "+91 98123 00000",
+      "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sumit Rewri Sir (OnlyIAS Admissions Head)",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    },
+    {
+      "id": "user-coun-5",
+      "name": "CA Nitin Goel (Commerce Admissions Head)",
+      "email": "nitin.goel@pw.live",
+      "role": "counselor",
+      "department_id": "dept-commerce-finance",
+      "phone": "+91 98123 00000",
+      "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=CA Nitin Goel (Commerce Admissions Head)",
+      "password_hash": "$2a$10$wN3tVq5L6E0F1H2I3J4K5OPQRSTUVWXYZ"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-engineering",
+      "name": "PW JEE & Engineering Department",
+      "code": "PW_ENG",
+      "head_counselor_name": "Alakh Pandey Sir / Rajwant Sir",
+      "head_counselor_email": "jee.counseling@pw.live",
+      "description": "Official Physics Wallah Online JEE Main & Advanced, B.Tech & GATE admissions department."
+    },
+    {
+      "id": "dept-medical",
+      "name": "PW NEET & Medical Department",
+      "code": "PW_MED",
+      "head_counselor_name": "Tarun Kumar Sir / Manish Dubey Sir",
+      "head_counselor_email": "neet.counseling@pw.live",
+      "description": "Official Physics Wallah Online NEET UG medical admissions department."
+    },
+    {
+      "id": "dept-civil-services",
+      "name": "PW OnlyIAS & Civil Services Department",
+      "code": "PW_UPSC",
+      "head_counselor_name": "Sumit Rewri Sir",
+      "head_counselor_email": "upsc.counseling@pw.live",
+      "description": "Official PW OnlyIAS Online UPSC CSE and State PSC admissions department."
+    },
+    {
+      "id": "dept-commerce-finance",
+      "name": "PW CA & Commerce Wallah Department",
+      "code": "PW_COMM",
+      "head_counselor_name": "CA Nitin Goel Sir",
+      "head_counselor_email": "commerce.counseling@pw.live",
+      "description": "Official PW Commerce Wallah Online CA Foundation & Intermediate admissions department."
+    },
+    {
+      "id": "dept-government-exams",
+      "name": "PW SSC, Railway & Banking Wallah Department",
+      "code": "PW_GOVT",
+      "head_counselor_name": "Arun Singh Rawat Sir",
+      "head_counselor_email": "govt.counseling@pw.live",
+      "description": "Official PW Online SSC CGL, CHSL, RRB, SBI & IBPS admissions department."
+    },
+    {
+      "id": "dept-defence-teaching",
+      "name": "PW Defence & Teaching Wallah Department",
+      "code": "PW_DEF_TCH",
+      "head_counselor_name": "Col. Rajesh Kumar / Teaching Panel",
+      "head_counselor_email": "defence.counseling@pw.live",
+      "description": "Official PW Online NDA, CDS, AFCAT, CTET & Super TET admissions department."
+    },
+    {
+      "id": "dept-foundation-school",
+      "name": "PW School & Foundation Wallah (6th-10th)",
+      "code": "PW_FND",
+      "head_counselor_name": "Asif Sir / Samridhi Mam",
+      "head_counselor_email": "foundation.counseling@pw.live",
+      "description": "Official PW Online Class 6th to 10th Board, NTSE & Olympiad admissions department."
+    },
+    {
+      "id": "dept-postgrad-mgmt",
+      "name": "PW MBA, Law & PG Admissions Department",
+      "code": "PW_PG_LAW",
+      "head_counselor_name": "MBA & Law Wallah Panel",
+      "head_counselor_email": "pg.counseling@pw.live",
+      "description": "Official PW Online CAT, MBA, CLAT Law & CUET PG admissions department."
+    }
+  ],
+  "verticals": [
+    {
+      "id": "vert-iitjee",
+      "department_id": "dept-engineering",
+      "vertical_name": "PW IIT-JEE Online (Main + Advanced)",
+      "category_type": "Engineering",
+      "target_audience": "Class 11th, 12th & Dropper students targeting IITs, NITs, IIITs",
+      "base_fee": 5999,
+      "duration_months": 12,
+      "success_rate_percentage": 94.2,
+      "primary_exams": [
+        "JEE Main",
+        "JEE Advanced",
+        "BITSAT"
+      ],
+      "live_batches": [
+        {
+          "name": "Arjuna JEE 2027 (Class 11th 2-Yr)",
+          "timing": "Live 4:00 PM",
+          "fee": 12000,
+          "validity": "Till JEE 2027"
+        },
+        {
+          "name": "Lakshya JEE 2026 (Class 12th Board+JEE)",
+          "timing": "Live 5:30 PM",
+          "fee": 6499,
+          "validity": "Till JEE 2026"
+        },
+        {
+          "name": "Prayas JEE 2026 (Droppers Flagship)",
+          "timing": "Live 8:00 AM",
+          "fee": 5999,
+          "validity": "Till JEE 2026"
+        },
+        {
+          "name": "Varun Advanced Rank Booster",
+          "timing": "Live 6:00 PM",
+          "fee": 3499,
+          "validity": "Till JEE Adv"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-neet",
+      "department_id": "dept-medical",
+      "vertical_name": "PW NEET-UG Online Medical Preparation",
+      "category_type": "Medical",
+      "target_audience": "Class 11th, 12th & Repeaters aiming for AIIMS, JIPMER, Govt Medical Colleges",
+      "base_fee": 5499,
+      "duration_months": 12,
+      "success_rate_percentage": 93.8,
+      "primary_exams": [
+        "NEET UG"
+      ],
+      "live_batches": [
+        {
+          "name": "Arjuna NEET 2027 (Class 11th 2-Yr)",
+          "timing": "Live 4:00 PM",
+          "fee": 12000,
+          "validity": "Till NEET 2027"
+        },
+        {
+          "name": "Lakshya NEET 2026 (Class 12th)",
+          "timing": "Live 5:30 PM",
+          "fee": 6499,
+          "validity": "Till NEET 2026"
+        },
+        {
+          "name": "Yakeen NEET 2026 (Droppers 700+ Target)",
+          "timing": "Live 8:00 AM",
+          "fee": 5499,
+          "validity": "Till NEET 2026"
+        },
+        {
+          "name": "Pathanjali Intensive Repeater Batch",
+          "timing": "Live 9:30 AM",
+          "fee": 5999,
+          "validity": "Till NEET 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-upsc",
+      "department_id": "dept-civil-services",
+      "vertical_name": "PW OnlyIAS UPSC CSE Online (Prelims + Mains)",
+      "category_type": "Govt_Job",
+      "target_audience": "College Graduates & Working Aspirants preparing for IAS, IPS, IFS",
+      "base_fee": 7999,
+      "duration_months": 18,
+      "success_rate_percentage": 84.5,
+      "primary_exams": [
+        "UPSC CSE Prelims",
+        "UPSC CSE Mains",
+        "CSAT"
+      ],
+      "live_batches": [
+        {
+          "name": "Sankalp UPSC CSE 2026 (Bilingual GS+CSAT)",
+          "timing": "Live 6:30 PM",
+          "fee": 7999,
+          "validity": "Till Mains 2026"
+        },
+        {
+          "name": "Titan UPSC CSE 2026 (English Medium)",
+          "timing": "Live 8:00 AM",
+          "fee": 9999,
+          "validity": "Till Mains 2026"
+        },
+        {
+          "name": "Prarambh 3-Year Foundation (Undergrads)",
+          "timing": "Weekend Live",
+          "fee": 14999,
+          "validity": "3 Years"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-gate",
+      "department_id": "dept-engineering",
+      "vertical_name": "PW GATE Wallah Online (CS, ME, EE, CE, ECE)",
+      "category_type": "Engineering",
+      "target_audience": "B.Tech / B.E. students targeting IIT M.Tech & Maharatna PSUs",
+      "base_fee": 5499,
+      "duration_months": 10,
+      "success_rate_percentage": 90.1,
+      "primary_exams": [
+        "GATE CS",
+        "GATE ME",
+        "GATE EE",
+        "GATE Civil"
+      ],
+      "live_batches": [
+        {
+          "name": "Parakram GATE 2026 (All Engineering Branches)",
+          "timing": "Live 7:00 PM",
+          "fee": 5499,
+          "validity": "Till Feb 2026"
+        },
+        {
+          "name": "Shreshtha GATE 2-Year (2nd & 3rd Year)",
+          "timing": "Live 8:30 PM",
+          "fee": 8999,
+          "validity": "2 Years"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-ca",
+      "department_id": "dept-commerce-finance",
+      "vertical_name": "PW CA Wallah Online (Foundation + Inter)",
+      "category_type": "Commerce",
+      "target_audience": "ICAI Chartered Accountancy Aspirants after Class 12th",
+      "base_fee": 4999,
+      "duration_months": 12,
+      "success_rate_percentage": 86.4,
+      "primary_exams": [
+        "ICAI CA Foundation",
+        "ICAI CA Intermediate"
+      ],
+      "live_batches": [
+        {
+          "name": "Sampurna CA Foundation (Nov 2025 / May 2026)",
+          "timing": "Live 10:00 AM",
+          "fee": 4999,
+          "validity": "Till Exam"
+        },
+        {
+          "name": "Samarth CA Intermediate (Both Groups G1+G2)",
+          "timing": "Live 2:00 PM",
+          "fee": 11999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-sscraily",
+      "department_id": "dept-government-exams",
+      "vertical_name": "PW SSC & Railway Wallah Online",
+      "category_type": "Govt_Job",
+      "target_audience": "Graduates & 12th pass aiming for Central Govt Ministries & RRB NTPC",
+      "base_fee": 2999,
+      "duration_months": 9,
+      "success_rate_percentage": 91.2,
+      "primary_exams": [
+        "SSC CGL",
+        "SSC CHSL",
+        "RRB NTPC",
+        "SSC GD"
+      ],
+      "live_batches": [
+        {
+          "name": "Brahmastra SSC CGL Tier 1 + Tier 2",
+          "timing": "Live 9:00 AM",
+          "fee": 2999,
+          "validity": "1 Year"
+        },
+        {
+          "name": "SSC MahaPack (All SSC & Railway Exams 1-Yr)",
+          "timing": "All Live Batches",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-banking",
+      "department_id": "dept-government-exams",
+      "vertical_name": "PW Banking Wallah Online (SBI, IBPS, RBI)",
+      "category_type": "Govt_Job",
+      "target_audience": "Graduates targeting Probationary Officer (PO) and Clerical posts",
+      "base_fee": 3999,
+      "duration_months": 8,
+      "success_rate_percentage": 88.7,
+      "primary_exams": [
+        "SBI PO",
+        "IBPS PO",
+        "RBI Grade B",
+        "IBPS Clerk"
+      ],
+      "live_batches": [
+        {
+          "name": "Bank MahaPack (SBI PO + IBPS + RBI All Exams)",
+          "timing": "Daily Live 8:00 AM",
+          "fee": 3999,
+          "validity": "1 Year"
+        },
+        {
+          "name": "PW Bank Mains & Descriptive Writing",
+          "timing": "Live 6:00 PM",
+          "fee": 3499,
+          "validity": "6 Months"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-foundation",
+      "department_id": "dept-foundation-school",
+      "vertical_name": "PW Class 10th Board (Udaan Batch Online)",
+      "category_type": "Foundation",
+      "target_audience": "Class 10th CBSE/State students targeting 98%+ Board scores & NTSE",
+      "base_fee": 4499,
+      "duration_months": 12,
+      "success_rate_percentage": 97.4,
+      "primary_exams": [
+        "CBSE 10th Board",
+        "NTSE",
+        "IOQM Olympiad"
+      ],
+      "live_batches": [
+        {
+          "name": "Udaan 2026 (Class 10th Board 98%+ Flagship)",
+          "timing": "Live 5:00 PM",
+          "fee": 4499,
+          "validity": "Till Board Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-prefoundation",
+      "department_id": "dept-foundation-school",
+      "vertical_name": "PW Middle School & Olympiads (Neev & Umang)",
+      "category_type": "Foundation",
+      "target_audience": "Class 6th, 7th, 8th & 9th students building early competitive aptitude",
+      "base_fee": 3499,
+      "duration_months": 12,
+      "success_rate_percentage": 96.8,
+      "primary_exams": [
+        "SOF Science & Math Olympiad",
+        "Class 9th Board",
+        "IOQM"
+      ],
+      "live_batches": [
+        {
+          "name": "Neev Batch (Class 9th Full Year)",
+          "timing": "Live 4:00 PM",
+          "fee": 3499,
+          "validity": "1 Year"
+        },
+        {
+          "name": "Umang Batch (Class 8th Foundation)",
+          "timing": "Live 6:00 PM",
+          "fee": 2999,
+          "validity": "1 Year"
+        },
+        {
+          "name": "Pratham Olympiad Special Batch",
+          "timing": "Weekend Live",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-defence",
+      "department_id": "dept-defence-teaching",
+      "vertical_name": "PW Defence Wallah Online (NDA, CDS, AFCAT)",
+      "category_type": "Govt_Job",
+      "target_audience": "Class 11th, 12th & Graduates aspiring for Indian Armed Forces & SSB",
+      "base_fee": 4999,
+      "duration_months": 12,
+      "success_rate_percentage": 89.2,
+      "primary_exams": [
+        "UPSC NDA",
+        "UPSC CDS",
+        "AFCAT",
+        "5-Day SSB Interview"
+      ],
+      "live_batches": [
+        {
+          "name": "Shaurya NDA (Written + 5-Day SSB Mastery)",
+          "timing": "Live 5:00 PM",
+          "fee": 4999,
+          "validity": "Till NDA 2026"
+        },
+        {
+          "name": "Shakti CDS (IMA, OTA, AFA, INA)",
+          "timing": "Live 7:00 PM",
+          "fee": 4499,
+          "validity": "Till CDS 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-teaching",
+      "department_id": "dept-defence-teaching",
+      "vertical_name": "PW Teaching Wallah Online (CTET & Super TET)",
+      "category_type": "Govt_Job",
+      "target_audience": "B.Ed & D.El.Ed qualified aspirants for KVS, DSSSB, CTET & State TET",
+      "base_fee": 2499,
+      "duration_months": 6,
+      "success_rate_percentage": 93.5,
+      "primary_exams": [
+        "CTET Paper 1 & 2",
+        "UP Super TET",
+        "KVS PRT/TGT/PGT"
+      ],
+      "live_batches": [
+        {
+          "name": "CTET Target 135+ Batch (Paper 1 & Paper 2)",
+          "timing": "Live 10:00 AM",
+          "fee": 2499,
+          "validity": "Till CTET Exam"
+        },
+        {
+          "name": "Vijay UP Super TET Assistant Teacher Batch",
+          "timing": "Live 2:00 PM",
+          "fee": 2199,
+          "validity": "Till Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-commerce",
+      "department_id": "dept-commerce-finance",
+      "vertical_name": "PW CUET Wallah Online (DU, BHU, JNU, SRCC)",
+      "category_type": "Commerce",
+      "target_audience": "Class 12th Science, Commerce & Arts students aiming for top central universities",
+      "base_fee": 3499,
+      "duration_months": 6,
+      "success_rate_percentage": 95.8,
+      "primary_exams": [
+        "CUET UG (Domain + General Test + English)"
+      ],
+      "live_batches": [
+        {
+          "name": "Gurukul CUET UG Complete Selection Batch",
+          "timing": "Live 4:30 PM",
+          "fee": 3499,
+          "validity": "Till CUET 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-bpsc",
+      "department_id": "dept-civil-services",
+      "vertical_name": "PW BPSC Wallah Online (Bihar Civil Services)",
+      "category_type": "Govt_Job",
+      "target_audience": "Bihar Public Service Commission 71st CCE aspirants",
+      "base_fee": 3999,
+      "duration_months": 12,
+      "success_rate_percentage": 85.2,
+      "primary_exams": [
+        "BPSC Prelims",
+        "BPSC Mains",
+        "Bihar CDPO"
+      ],
+      "live_batches": [
+        {
+          "name": "Chanakya BPSC 71st Foundation Batch",
+          "timing": "Live 5:00 PM",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-uppsc",
+      "department_id": "dept-civil-services",
+      "vertical_name": "PW UPPSC Wallah Online (UP Civil Services)",
+      "category_type": "Govt_Job",
+      "target_audience": "Uttar Pradesh Combined State / Upper Subordinate exam candidates",
+      "base_fee": 3999,
+      "duration_months": 12,
+      "success_rate_percentage": 86,
+      "primary_exams": [
+        "UPPSC PCS Prelims + Mains",
+        "UP RO/ARO"
+      ],
+      "live_batches": [
+        {
+          "name": "Pratap UPPSC Foundation & Mains Batch",
+          "timing": "Live 6:00 PM",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-mba",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW MBA Wallah Online (CAT, XAT, SNAP)",
+      "category_type": "Professional",
+      "target_audience": "Graduates aiming for IIMs, XLRI, FMS Delhi",
+      "base_fee": 7999,
+      "duration_months": 10,
+      "success_rate_percentage": 91.4,
+      "primary_exams": [
+        "CAT 2026",
+        "XAT",
+        "SNAP",
+        "NMAT"
+      ],
+      "live_batches": [
+        {
+          "name": "Pioneer CAT 2026 Comprehensive Batch",
+          "timing": "Live 8:00 PM",
+          "fee": 7999,
+          "validity": "Till CAT 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-law",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW Law Wallah Online (CLAT, AILET, NLUs)",
+      "category_type": "Professional",
+      "target_audience": "Class 11th, 12th & Droppers targeting National Law Universities",
+      "base_fee": 6999,
+      "duration_months": 12,
+      "success_rate_percentage": 89.5,
+      "primary_exams": [
+        "CLAT UG",
+        "AILET",
+        "SLAT"
+      ],
+      "live_batches": [
+        {
+          "name": "Achievers CLAT 2026 (NLSIU Bangalore Target)",
+          "timing": "Live 6:30 PM",
+          "fee": 6999,
+          "validity": "Till CLAT 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-ugcnet",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW UGC NET & CSIR NET Online (JRF + Assistant Professor)",
+      "category_type": "Research",
+      "target_audience": "Postgraduates aiming for UGC JRF & PhD admissions",
+      "base_fee": 4999,
+      "duration_months": 6,
+      "success_rate_percentage": 87.8,
+      "primary_exams": [
+        "UGC NET Paper 1 + 2",
+        "CSIR NET Life Sciences/Chemical Sciences"
+      ],
+      "live_batches": [
+        {
+          "name": "Sankalp UGC NET Paper 1 & Paper 2 Batch",
+          "timing": "Live 3:00 PM",
+          "fee": 4999,
+          "validity": "Till Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-cuetpg",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW CUET PG Master Selection Online",
+      "category_type": "Research",
+      "target_audience": "Graduating students targeting MA, MSc, MCom in Central Universities",
+      "base_fee": 3999,
+      "duration_months": 6,
+      "success_rate_percentage": 91.5,
+      "primary_exams": [
+        "CUET PG MA Economics",
+        "CUET PG MSc",
+        "CUET PG MCA"
+      ],
+      "live_batches": [
+        {
+          "name": "Master Selection CUET PG 2026 Batch",
+          "timing": "Live 5:00 PM",
+          "fee": 3999,
+          "validity": "Till CUET PG"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-stateboard",
+      "department_id": "dept-foundation-school",
+      "vertical_name": "PW State Board Wallah (UP, Bihar, MP Board)",
+      "category_type": "Language",
+      "target_audience": "Class 11th & 12th State Board Hindi medium students",
+      "base_fee": 2499,
+      "duration_months": 12,
+      "success_rate_percentage": 96.2,
+      "primary_exams": [
+        "UP Board 12th",
+        "Bihar Board 12th (BSEB)",
+        "MP Board"
+      ],
+      "live_batches": [
+        {
+          "name": "Karmveer Hindi Medium 12th Board Batch",
+          "timing": "Live 3:00 PM",
+          "fee": 2499,
+          "validity": "Till Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-pwskills",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW Skills Online (Data Science, Java & Full Stack)",
+      "category_type": "Professional",
+      "target_audience": "College students & working professionals upskilling for software jobs",
+      "base_fee": 6999,
+      "duration_months": 6,
+      "success_rate_percentage": 92.8,
+      "primary_exams": [
+        "PW Skills Placement Certified Program"
+      ],
+      "live_batches": [
+        {
+          "name": "Full Stack Web Dev & AI Career Track",
+          "timing": "Live 8:00 PM",
+          "fee": 6999,
+          "validity": "1 Year Access"
+        },
+        {
+          "name": "Data Science & GenAI Masterclass",
+          "timing": "Live 9:00 PM",
+          "fee": 7999,
+          "validity": "1 Year Access"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-iitjam",
+      "department_id": "dept-engineering",
+      "vertical_name": "PW IIT-JAM Online (Physics, Chem, Math, Bio)",
+      "category_type": "Research",
+      "target_audience": "B.Sc students preparing for IITs & IISc Bangalore M.Sc",
+      "base_fee": 4999,
+      "duration_months": 9,
+      "success_rate_percentage": 89.4,
+      "primary_exams": [
+        "IIT-JAM Physics",
+        "IIT-JAM Chemistry",
+        "IIT-JAM Mathematics"
+      ],
+      "live_batches": [
+        {
+          "name": "Saakaar IIT-JAM 2026 Master Batch",
+          "timing": "Live 6:00 PM",
+          "fee": 4999,
+          "validity": "Till Feb 2026"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-mppsc",
+      "department_id": "dept-civil-services",
+      "vertical_name": "PW MPPSC Wallah Online (MP Civil Services)",
+      "category_type": "Govt_Job",
+      "target_audience": "Madhya Pradesh PSC Prelims & Mains aspirants",
+      "base_fee": 3999,
+      "duration_months": 12,
+      "success_rate_percentage": 84.8,
+      "primary_exams": [
+        "MPPSC State Services Prelims + Mains"
+      ],
+      "live_batches": [
+        {
+          "name": "Vikram MPPSC 2026 Foundation Batch",
+          "timing": "Live 7:00 PM",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-nursing",
+      "department_id": "dept-medical",
+      "vertical_name": "PW Nursing Wallah Online (AIIMS NORCET, B.Sc Nursing)",
+      "category_type": "Medical",
+      "target_audience": "Nursing graduates & 12th PCB students targeting AIIMS Nursing Officer",
+      "base_fee": 3499,
+      "duration_months": 6,
+      "success_rate_percentage": 91,
+      "primary_exams": [
+        "AIIMS NORCET",
+        "B.Sc Nursing Entrance"
+      ],
+      "live_batches": [
+        {
+          "name": "Ayushman AIIMS NORCET 2026 Batch",
+          "timing": "Live 11:00 AM",
+          "fee": 3499,
+          "validity": "Till Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-ras",
+      "department_id": "dept-civil-services",
+      "vertical_name": "PW Rajasthan Wallah (RPSC RAS, REET, Patwar)",
+      "category_type": "Govt_Job",
+      "target_audience": "Rajasthan State Govt competitive exam aspirants",
+      "base_fee": 3999,
+      "duration_months": 12,
+      "success_rate_percentage": 86.5,
+      "primary_exams": [
+        "RPSC RAS",
+        "Rajasthan CET",
+        "REET"
+      ],
+      "live_batches": [
+        {
+          "name": "Chetak RPSC RAS 2026 Complete Batch",
+          "timing": "Live 4:00 PM",
+          "fee": 3999,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-commerceboards",
+      "department_id": "dept-commerce-finance",
+      "vertical_name": "PW Class 11th & 12th Commerce Board Online",
+      "category_type": "Commerce",
+      "target_audience": "Class 11th & 12th Commerce students (Accounts, BST, Eco, Math)",
+      "base_fee": 3499,
+      "duration_months": 12,
+      "success_rate_percentage": 97,
+      "primary_exams": [
+        "CBSE 12th Commerce Boards"
+      ],
+      "live_batches": [
+        {
+          "name": "Kautilya 12th Commerce Board 2026 Batch",
+          "timing": "Live 5:30 PM",
+          "fee": 3499,
+          "validity": "Till Boards"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-agriculture",
+      "department_id": "dept-medical",
+      "vertical_name": "PW Agriculture Wallah (ICAR AIEEA & State Agri Exams)",
+      "category_type": "Medical",
+      "target_audience": "B.Sc Agriculture aspirants and ICAR exam candidates",
+      "base_fee": 3499,
+      "duration_months": 8,
+      "success_rate_percentage": 90.5,
+      "primary_exams": [
+        "ICAR AIEEA UG/PG",
+        "State Agriculture CET"
+      ],
+      "live_batches": [
+        {
+          "name": "Krishi ICAR 2026 Selection Batch",
+          "timing": "Live 3:30 PM",
+          "fee": 3499,
+          "validity": "Till ICAR"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-cdsafcat",
+      "department_id": "dept-defence-teaching",
+      "vertical_name": "PW CDS & AFCAT Online (Flying & Ground Officer)",
+      "category_type": "Govt_Job",
+      "target_audience": "Graduates preparing for Air Force (AFCAT) & Armed Forces Commission",
+      "base_fee": 3999,
+      "duration_months": 6,
+      "success_rate_percentage": 88.9,
+      "primary_exams": [
+        "AFCAT 1 & 2",
+        "UPSC CDS (IMA/AFA)"
+      ],
+      "live_batches": [
+        {
+          "name": "Garud AFCAT 2026 Master Selection Batch",
+          "timing": "Live 7:30 PM",
+          "fee": 3999,
+          "validity": "Till Exam"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-gpat",
+      "department_id": "dept-medical",
+      "vertical_name": "PW GPAT Wallah Online (M.Pharm & NIPER Entrance)",
+      "category_type": "Medical",
+      "target_audience": "B.Pharm students targeting NIPER and top Pharmacy institutions",
+      "base_fee": 4499,
+      "duration_months": 9,
+      "success_rate_percentage": 92,
+      "primary_exams": [
+        "GPAT (Graduate Pharmacy Aptitude Test)",
+        "NIPER JEE"
+      ],
+      "live_batches": [
+        {
+          "name": "Pharma Master GPAT 2026 Batch",
+          "timing": "Live 8:00 PM",
+          "fee": 4499,
+          "validity": "Till GPAT"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-english",
+      "department_id": "dept-postgrad-mgmt",
+      "vertical_name": "PW Spoken English & Personality Wallah Online",
+      "category_type": "Language",
+      "target_audience": "Students and job seekers wanting fluent English and interview confidence",
+      "base_fee": 1499,
+      "duration_months": 3,
+      "success_rate_percentage": 98.5,
+      "primary_exams": [
+        "Spoken English Fluency & Corporate Interview Training"
+      ],
+      "live_batches": [
+        {
+          "name": "Speak Confident 90-Day Live English Mastery",
+          "timing": "Live 7:00 PM",
+          "fee": 1499,
+          "validity": "6 Months"
+        }
+      ],
+      "is_active": 1
+    },
+    {
+      "id": "vert-vidyapeeth",
+      "department_id": "dept-engineering",
+      "vertical_name": "PW Vidyapeeth Offline Centers Admissions (Kota, Delhi, Patna, 80+ Cities)",
+      "category_type": "Engineering",
+      "target_audience": "Students seeking physical classroom coaching with Kota top faculty in 80+ cities",
+      "base_fee": 55000,
+      "duration_months": 12,
+      "success_rate_percentage": 95.5,
+      "primary_exams": [
+        "JEE Main + Adv Offline",
+        "NEET UG Offline"
+      ],
+      "live_batches": [
+        {
+          "name": "PW Vidyapeeth Kota Offline Center (JEE/NEET)",
+          "timing": "Morning 8:00 AM",
+          "fee": 55000,
+          "validity": "1 Year"
+        },
+        {
+          "name": "PW Vidyapeeth Delhi-NCR Centers (Janakpuri, Kalu Sarai)",
+          "timing": "Morning 8:30 AM",
+          "fee": 58000,
+          "validity": "1 Year"
+        },
+        {
+          "name": "PW Vidyapeeth Patna / Lucknow / Varanasi Centers",
+          "timing": "Morning 8:00 AM",
+          "fee": 49000,
+          "validity": "1 Year"
+        }
+      ],
+      "is_active": 1
+    }
+  ],
+  "vertical_toppers": [
+    {
+      "id": "top-1",
+      "vertical_id": "vert-iitjee",
+      "topper_name": "Mridul Agarwal",
+      "rank_achieved": "AIR 01 JEE Advanced",
+      "marks_or_percentile": "348 / 360 Marks (Highest in History)",
+      "batch_year": 2021,
+      "city": "Jaipur, Rajasthan",
+      "photo_url": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "PW ke teachers ka physics approach aur DPPs ne mera problem-solving speed double kar diya.",
+      "college_admitted": "IIT Bombay - Computer Science"
+    },
+    {
+      "id": "top-2",
+      "vertical_id": "vert-neet",
+      "topper_name": "Tathagat Awatar",
+      "rank_achieved": "AIR 01 NEET UG",
+      "marks_or_percentile": "720 / 720 (Perfect Score)",
+      "batch_year": 2024,
+      "city": "Madhubani, Bihar",
+      "photo_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "Yakeen batch se padhke NCERT line-by-line clear ho gayi. Alakh Sir & MR Sir ki guidance se 720 score kiya.",
+      "college_admitted": "AIIMS New Delhi"
+    },
+    {
+      "id": "top-3",
+      "vertical_id": "vert-upsc",
+      "topper_name": "Garima Lohia, IAS",
+      "rank_achieved": "AIR 02 UPSC CSE",
+      "marks_or_percentile": "1063 / 2025 (IAS Cadre)",
+      "batch_year": 2023,
+      "city": "Buxar, Bihar",
+      "photo_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "PW OnlyIAS Prahar aur Sumit Sir ki daily editorial analysis mains answer writing mein game changer thi.",
+      "college_admitted": "LBSNAA Mussoorie (IAS)"
+    },
+    {
+      "id": "top-4",
+      "vertical_id": "vert-upsc",
+      "topper_name": "Aniruddh Yadav, IPS",
+      "rank_achieved": "AIR 08 UPSC CSE",
+      "marks_or_percentile": "1051 / 2025 (IPS Cadre)",
+      "batch_year": 2023,
+      "city": "Delhi",
+      "photo_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "PW OnlyIAS foundation lectures provided clear conceptual clarity for GS papers.",
+      "college_admitted": "SVPNPA Hyderabad (IPS)"
+    },
+    {
+      "id": "top-5",
+      "vertical_id": "vert-gate",
+      "topper_name": "Sujal Singhal",
+      "rank_achieved": "AIR 01 GATE CS",
+      "marks_or_percentile": "1000 GATE Score",
+      "batch_year": 2024,
+      "city": "Kota, Rajasthan",
+      "photo_url": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "GATE Wallah ke Parakram batch ke mock tests exact GATE CBT interface jaise the.",
+      "college_admitted": "IISc Bangalore (M.Tech CS)"
+    },
+    {
+      "id": "top-6",
+      "vertical_id": "vert-ca",
+      "topper_name": "Aditi Singhania",
+      "rank_achieved": "AIR 01 CA Final",
+      "marks_or_percentile": "618 / 800 Marks",
+      "batch_year": 2024,
+      "city": "Kolkata, West Bengal",
+      "photo_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "CA Nitin Goel Sir ke practical accounting examples se difficult standards asaan ho gaye.",
+      "college_admitted": "ICAI Chartered Accountant"
+    },
+    {
+      "id": "top-7",
+      "vertical_id": "vert-sscraily",
+      "topper_name": "Gaurav Tewari",
+      "rank_achieved": "AIR 02 SSC CGL",
+      "marks_or_percentile": "342 / 390 Marks",
+      "batch_year": 2023,
+      "city": "Kanpur, UP",
+      "photo_url": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
+      "testimonial_quote": "SSC Wallah Brahmastra batch se speed maths 30 seconds mein solve hone laga.",
+      "college_admitted": "Income Tax Inspector"
+    }
+  ],
+  "counselors": [
+    {
+      "id": "coun-1",
+      "name": "Alakh Pandey Sir",
+      "email": "alakh.pandey@pw.live",
+      "department_id": "dept-engineering",
+      "assigned_verticals": [
+        "vert-iitjee",
+        "vert-neet",
+        "vert-foundation"
+      ],
+      "target_monthly_conversions": 100,
+      "current_month_conversions": 88,
+      "conversion_rate_percentage": 88,
+      "active_leads_count": 120
+    },
+    {
+      "id": "coun-2",
+      "name": "Rajwant Singh Sir (Senior Academic Counselor)",
+      "email": "rajwant.singh@pw.live",
+      "department_id": "dept-engineering",
+      "assigned_verticals": [
+        "vert-iitjee",
+        "vert-gate",
+        "vert-vidyapeeth"
+      ],
+      "target_monthly_conversions": 70,
+      "current_month_conversions": 58,
+      "conversion_rate_percentage": 82.8,
+      "active_leads_count": 85
+    },
+    {
+      "id": "coun-3",
+      "name": "Dr. Manish Dubey (NEET Admissions Head)",
+      "email": "manish.dubey@pw.live",
+      "department_id": "dept-medical",
+      "assigned_verticals": [
+        "vert-neet",
+        "vert-nursing",
+        "vert-agriculture"
+      ],
+      "target_monthly_conversions": 75,
+      "current_month_conversions": 64,
+      "conversion_rate_percentage": 85.3,
+      "active_leads_count": 90
+    },
+    {
+      "id": "coun-4",
+      "name": "Sumit Rewri Sir (OnlyIAS Admissions Head)",
+      "email": "sumit.rewri@pw.live",
+      "department_id": "dept-civil-services",
+      "assigned_verticals": [
+        "vert-upsc",
+        "vert-bpsc",
+        "vert-uppsc",
+        "vert-mppsc"
+      ],
+      "target_monthly_conversions": 60,
+      "current_month_conversions": 52,
+      "conversion_rate_percentage": 86.6,
+      "active_leads_count": 70
+    },
+    {
+      "id": "coun-5",
+      "name": "CA Nitin Goel (Commerce Admissions Head)",
+      "email": "nitin.goel@pw.live",
+      "department_id": "dept-commerce-finance",
+      "assigned_verticals": [
+        "vert-ca",
+        "vert-commerce",
+        "vert-commerceboards"
+      ],
+      "target_monthly_conversions": 50,
+      "current_month_conversions": 41,
+      "conversion_rate_percentage": 82,
+      "active_leads_count": 65
+    }
+  ],
+  "counselor_vertical_mapping": [],
+  "pitches": [],
+  "leads": [
+    {
+      "id": "lead-101",
+      "student_name": "Aarav Sharma",
+      "parent_name": "Rajesh Sharma",
+      "phone": "+91 98765 43210",
+      "email": "aarav.sharma@example.com",
+      "target_vertical_id": "vert-iitjee",
+      "target_batch": "Arjuna JEE 2027 (Class 11th)",
+      "academic_score": 92,
+      "budget": 12000,
+      "status": "pitch_scheduled",
+      "assigned_counselor_id": "coun-2",
+      "notes": "Looking for 2-year Class 11th JEE Main+Advanced live online batch with Kota faculty.",
+      "created_at": "2026-08-20T10:00:00Z"
+    },
+    {
+      "id": "lead-102",
+      "student_name": "Ananya Verma",
+      "parent_name": "Suresh Verma",
+      "phone": "+91 98112 34567",
+      "email": "ananya.verma@example.com",
+      "target_vertical_id": "vert-neet",
+      "target_batch": "Yakeen NEET 2026 (Dropper)",
+      "academic_score": 88,
+      "budget": 6000,
+      "status": "pitch_sent",
+      "assigned_counselor_id": "coun-3",
+      "notes": "Scored 580 in 1st NEET attempt. Wants Yakeen dropper batch for 680+ target in 2026.",
+      "created_at": "2026-08-21T11:30:00Z"
+    },
+    {
+      "id": "lead-103",
+      "student_name": "Rohan Gupta",
+      "parent_name": "Vikas Gupta",
+      "phone": "+91 98223 45678",
+      "email": "rohan.gupta@example.com",
+      "target_vertical_id": "vert-upsc",
+      "target_batch": "Sankalp UPSC CSE 2026 (OnlyIAS)",
+      "academic_score": 84,
+      "budget": 8000,
+      "status": "negotiating",
+      "assigned_counselor_id": "coun-4",
+      "notes": "College final year student interested in PW OnlyIAS Prelims+Mains bilingual batch.",
+      "created_at": "2026-08-22T09:15:00Z"
+    },
+    {
+      "id": "lead-104",
+      "student_name": "Kavya Singhal",
+      "parent_name": "Sunil Singhal",
+      "phone": "+91 98334 56789",
+      "email": "kavya.singhal@example.com",
+      "target_vertical_id": "vert-ca",
+      "target_batch": "Sampurna CA Foundation (CA Wallah)",
+      "academic_score": 95,
+      "budget": 5000,
+      "status": "enrolled",
+      "assigned_counselor_id": "coun-5",
+      "notes": "Class 12th commerce 95% student enrolled in CA Foundation Nov 2025 batch.",
+      "created_at": "2026-08-22T12:00:00Z"
+    }
+  ],
+  "competitors": [],
+  "market_analysis": [],
+  "pitch_templates": [],
+  "follow_ups": [],
+  "audit_logs": [],
+  "pw_batches": [
+    {
+      "batch_id": "pw-lakshya-jee",
+      "batch_name": "LAKSHYA BATCH (JEE)",
+      "target_exam": "JEE Main + Advanced 2026",
+      "target_class": "12th / 12th Pass",
+      "duration": "1 Year",
+      "start_date": "2025-04-10",
+      "end_date": "2026-05-30",
+      "original_fees": 14999,
+      "discounted_fees": 6499,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English (Bilingual)",
+      "mode": "Online + Offline (Vidyapeeth)",
+      "teacher_names": "[\"Alakh Pandey\",\"ABJ Sir\",\"Manoj Sir\",\"Rajwant Singh\"]",
+      "description": "Flagship Class 12th Board + JEE Main & Advanced comprehensive 1-year program with Kota top faculties.",
+      "features": "[\"Daily Practice Problems (DPP) with Video Solutions\",\"All India Test Series (AITS) matching NTA computer interface\",\"Saarthi 1-on-1 AI Doubt Clearing Engine\",\"Khazana Video Vault with 50+ Top Teachers lectures\",\"Personalized Mentorship and Performance Analytics\"]",
+      "last_year_toppers": "[{\"name\":\"Mridul Agarwal\",\"rank\":\"AIR 01 JEE Adv\",\"score\":\"348/360\"},{\"name\":\"Subhashree Sahu\",\"rank\":\"AIR 25 JEE Adv\",\"score\":\"312/360\"},{\"name\":\"Pranjal Aggarwal\",\"rank\":\"AIR 89 JEE Adv\",\"score\":\"286/360\"}]",
+      "success_rate": 91.8,
+      "vertical_id": "vert-iitjee",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-arjuna-jee",
+      "batch_name": "ARJUNA BATCH (JEE)",
+      "target_exam": "JEE Main + Advanced 2027",
+      "target_class": "11th",
+      "duration": "2 Years",
+      "start_date": "2025-04-15",
+      "end_date": "2027-05-30",
+      "original_fees": 24000,
+      "discounted_fees": 12000,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Offline",
+      "teacher_names": "[\"Alakh Pandey\",\"ABJ Sir\",\"Sachin Jakhar\",\"Pankaj Sijairya\"]",
+      "description": "2-Year Integrated Foundation + Advanced program for Class 11th students transitioning from Class 10th.",
+      "features": "[\"2-year integrated structured syllabus from Class 11 fundamentals to Advanced\",\"Daily 2 live classes with interactive polls & doubt counters\",\"Printed Modules & Hardcopy Study Material shipped to home\",\"Monthly Parent-Teacher Meetings (PTM) with digital attendance tracking\"]",
+      "last_year_toppers": "[{\"name\":\"Kavya Singhal\",\"rank\":\"AIR 34 JEE Adv\",\"score\":\"302/360\"},{\"name\":\"Aman Deep\",\"rank\":\"AIR 78 JEE Adv\",\"score\":\"290/360\"}]",
+      "success_rate": 93.2,
+      "vertical_id": "vert-iitjee",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-lakshya-neet",
+      "batch_name": "LAKSHYA BATCH (NEET)",
+      "target_exam": "NEET UG 2026",
+      "target_class": "12th / Dropper",
+      "duration": "1 Year",
+      "start_date": "2025-04-12",
+      "end_date": "2026-05-15",
+      "original_fees": 14999,
+      "discounted_fees": 6499,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Offline (Vidyapeeth)",
+      "teacher_names": "[\"Alakh Pandey\",\"Tarun Sir\",\"Rabbani Sir\",\"MR Sir\",\"Manish Dubey\"]",
+      "description": "Premier 1-year NEET UG medical entrance preparation with 100% NCERT line-by-line focus.",
+      "features": "[\"100% NCERT Line-by-Line Biology 360/360 Blueprint\",\"MR Sir Special Physics Mechanics & Optics shortcut techniques\",\"Doorstep OMR test simulation sheets for real exam conditioning\",\"Daily Doubt Solving with certified MBBS doctor mentors\"]",
+      "last_year_toppers": "[{\"name\":\"Samuel Harshith\",\"rank\":\"AIR 24 NEET UG\",\"score\":\"715/720\"},{\"name\":\"Dr. Rohit Sharma\",\"rank\":\"AIR 48 NEET UG\",\"score\":\"708/720\"},{\"name\":\"150+ Selections under AIR 1000\",\"rank\":\"Top Rank Batch\"}]",
+      "success_rate": 92.6,
+      "vertical_id": "vert-neet",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-yugen-neet",
+      "batch_name": "YUGEN BATCH (NEET)",
+      "target_exam": "NEET UG 2027",
+      "target_class": "11th",
+      "duration": "2 Years",
+      "start_date": "2025-04-20",
+      "end_date": "2027-05-15",
+      "original_fees": 16000,
+      "discounted_fees": 7999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Hybrid",
+      "teacher_names": "[\"Tarun Sir\",\"MR Sir\",\"Pankaj Sijairya\"]",
+      "description": "2-Year foundation-to-advanced medical entrance course for Class 11th PCB students.",
+      "features": "[\"Early medical mindset development and NCERT core building\",\"Comprehensive Zoology, Botany, Physics & Chemistry modules\",\"Chapter-wise Mindmaps & High-Yield Diagnostic Quizzes\"]",
+      "last_year_toppers": "[{\"name\":\"Pooja Nair\",\"rank\":\"AIR 56 NEET UG\",\"score\":\"705/720\"}]",
+      "success_rate": 94,
+      "vertical_id": "vert-neet",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-pathanjali-neet",
+      "batch_name": "PATHANJALI BATCH (NEET Dropper)",
+      "target_exam": "NEET UG 2026",
+      "target_class": "Dropper (12th Pass)",
+      "duration": "1 Year Intensive",
+      "start_date": "2025-05-10",
+      "end_date": "2026-05-15",
+      "original_fees": 13999,
+      "discounted_fees": 5999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Offline",
+      "teacher_names": "[\"Alakh Pandey\",\"Tarun Sir\",\"MR Sir\",\"Amit Mahajan\"]",
+      "description": "High-intensity repeater batch engineered for students targeting 680+ marks in 2nd attempt.",
+      "features": "[\"Zero to Advanced speed syllabus coverage in 7 months\",\"Weakness diagnostic testing & tailored error notebooks\",\"Daily 200 question marathon sessions and OMR speed tests\"]",
+      "last_year_toppers": "[{\"name\":\"Tathagat Awatar\",\"rank\":\"AIR 01 NEET (720/720)\",\"score\":\"Perfect Score\"},{\"name\":\"Ritesh Agrawal\",\"rank\":\"AIR 62 NEET\",\"score\":\"702/720\"}]",
+      "success_rate": 93.5,
+      "vertical_id": "vert-neet",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-udaan-foundation",
+      "batch_name": "UDAAN BATCH (Class 10th)",
+      "target_exam": "Class 10th Board 98%+ & NTSE/IOQM",
+      "target_class": "10th",
+      "duration": "1 Year",
+      "start_date": "2025-04-01",
+      "end_date": "2026-03-31",
+      "original_fees": 9999,
+      "discounted_fees": 4499,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Offline",
+      "teacher_names": "[\"Asif Sir\",\"Samridhi Mam\",\"Sunil Sir\"]",
+      "description": "Dual preparation for 98%+ Board scores and Olympiad/NTSE foundation.",
+      "features": "[\"3D interactive visual simulations in Physics & Biology\",\"Mental Aptitude and Advanced Logical Reasoning modules\",\"Previous 10 Years Board Papers with examiner evaluation marking schemes\"]",
+      "last_year_toppers": "[{\"name\":\"Aarav Singhal\",\"rank\":\"99.4% CBSE Board\",\"score\":\"State Topper\"},{\"name\":\"Rohan Bose\",\"rank\":\"IOQM Qualified & 98.8%\",\"score\":\"Gold Medal\"}]",
+      "success_rate": 96.8,
+      "vertical_id": "vert-foundation",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-pratham-foundation",
+      "batch_name": "PRATHAM BATCH (Olympiads / NTSE)",
+      "target_exam": "NTSE, SOF Olympiads, IOQM Foundation",
+      "target_class": "8th-10th",
+      "duration": "1 Year",
+      "start_date": "2025-04-05",
+      "end_date": "2026-03-31",
+      "original_fees": 8999,
+      "discounted_fees": 3999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online",
+      "teacher_names": "[\"Sunil Sir\",\"Ritika Mam\",\"Akash Sir\"]",
+      "description": "Aptitude and competitive thinking course for middle school math & science olympiads.",
+      "features": "[\"Vedic Math fast calculation methods\",\"International Math & Junior Science Olympiad question banks\",\"Zero exam anxiety gamified learning modules\"]",
+      "last_year_toppers": "[{\"name\":\"Ishita Sharma\",\"rank\":\"SOF Gold Medalist (Class 9)\",\"score\":\"Rank 1\"}]",
+      "success_rate": 97.2,
+      "vertical_id": "vert-prefoundation",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-gate-batch",
+      "batch_name": "PW GATE PARAKRAM BATCH",
+      "target_exam": "GATE 2026 (CS / ME / CE / EE / ECE)",
+      "target_class": "B.Tech / B.E. / Graduate",
+      "duration": "8-10 Months",
+      "start_date": "2025-05-01",
+      "end_date": "2026-02-28",
+      "original_fees": 11999,
+      "discounted_fees": 5499,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish / English",
+      "mode": "Online + Live",
+      "teacher_names": "[\"Pankaj Shukla Sir\",\"Chandan Gupta Sir\",\"Vishvadeep Gothi Sir\"]",
+      "description": "Complete GATE test series and PSU Maharatna exam preparation across 5 engineering branches.",
+      "features": "[\"Virtual Calculator & Speed-Math solving drills\",\"Complete Post-GATE PSU Interview Guidance & CCMT Counseling\",\"8,000+ Graded Numerical Answer Type (NAT) problems with video solutions\"]",
+      "last_year_toppers": "[{\"name\":\"Sujal Singhal\",\"rank\":\"AIR 01 GATE CS\",\"score\":\"1000 Score\"},{\"name\":\"Ankit Mishra\",\"rank\":\"AIR 02 GATE ME\",\"score\":\"965 Score\"}]",
+      "success_rate": 89.5,
+      "vertical_id": "vert-gate",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-upsc-sampoorna",
+      "batch_name": "PW UPSC SAMPOORNA BATCH",
+      "target_exam": "UPSC CSE 2026 (Prelims + Mains + CSAT + Interview)",
+      "target_class": "Graduate / Working Professional",
+      "duration": "18 Months",
+      "start_date": "2025-06-01",
+      "end_date": "2026-11-30",
+      "original_fees": 18999,
+      "discounted_fees": 7999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi / English (Separate Batches)",
+      "mode": "Online + OnlyIAS Hybrid",
+      "teacher_names": "[\"Sumit Rewri Sir (OnlyIAS)\",\"Dr. Sudhir Sharma\",\"Dipendra Sir\",\"Nitin Sir\"]",
+      "description": "Comprehensive UPSC Civil Services program by PW OnlyIAS team covering Prelims GS, CSAT, Essay, and Mains.",
+      "features": "[\"Daily 12-Hour Mains Answer Evaluation by Evaluator Board\",\"PW OnlyIAS Prahar Monthly Current Affairs Magazine\",\"1-on-1 Mentorship by Ex-UPSC Interview Candidates\"]",
+      "last_year_toppers": "[{\"name\":\"Garima Lohia, IAS\",\"rank\":\"AIR 02 UPSC CSE\",\"score\":\"IAS Cadre\"},{\"name\":\"Aniruddh Yadav, IPS\",\"rank\":\"AIR 08 UPSC CSE\",\"score\":\"IPS Cadre\"},{\"name\":\"Kanika Goyal, IFS\",\"rank\":\"AIR 09 UPSC CSE\",\"score\":\"IFS Cadre\"}]",
+      "success_rate": 82.4,
+      "vertical_id": "vert-upsc",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-upsc-foundation",
+      "batch_name": "PW UPSC PRARAMBH FOUNDATION",
+      "target_exam": "UPSC CSE 2027/2028 (3-Year College Integrated)",
+      "target_class": "12th Pass / Undergraduates",
+      "duration": "2-3 Years",
+      "start_date": "2025-07-01",
+      "end_date": "2028-05-30",
+      "original_fees": 28000,
+      "discounted_fees": 14999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online",
+      "teacher_names": "[\"Sumit Rewri Sir\",\"OnlyIAS Faculty Team\"]",
+      "description": "Foundational 3-year integrated UPSC course for college students beginning early from NCERT basics.",
+      "features": "[\"NCERT Class 6-12 line-by-line foundational deconstruction\",\"Editorial analysis & essay writing workshops\",\"Step-by-step GS subject mastery with weekend tests\"]",
+      "last_year_toppers": "[{\"name\":\"Shreya Roy\",\"rank\":\"AIR 45 UPSC CSE\",\"score\":\"1st Attempt\"}]",
+      "success_rate": 84,
+      "vertical_id": "vert-upsc",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-bank-foundation",
+      "batch_name": "PW BANK FOUNDATION BATCH",
+      "target_exam": "IBPS PO, SBI PO, RBI Grade B, Clerk",
+      "target_class": "Graduate",
+      "duration": "8 Months",
+      "start_date": "2025-05-15",
+      "end_date": "2026-01-31",
+      "original_fees": 9999,
+      "discounted_fees": 3999,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"Arun Singh Rawat Sir\",\"Puneet Kumar Sharma Sir\",\"Vishal Parihar Sir\"]",
+      "description": "Complete banking foundation covering Speed Maths, High-Level Reasoning Puzzles, and English Comprehension.",
+      "features": "[\"Vedic Speed Maths Arithmetic 30-second shortcut formulas\",\"Circular & Linear Floor Puzzle mastery series\",\"TCS iON banking CBT mock exam simulator\"]",
+      "last_year_toppers": "[{\"name\":\"Kritika Roy\",\"rank\":\"AIR 04 SBI PO\",\"score\":\"Selected\"},{\"name\":\"Rohan Deshmukh\",\"rank\":\"AIR 09 IBPS PO\",\"score\":\"Selected\"}]",
+      "success_rate": 87.5,
+      "vertical_id": "vert-banking",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-bank-mains",
+      "batch_name": "PW BANK MAINS & DESCRIPTIVE SPECIAL",
+      "target_exam": "SBI PO Mains, IBPS PO Mains, RBI Grade B Phase 2",
+      "target_class": "Banking Aspirant (Prelims Qualified)",
+      "duration": "4 Months",
+      "start_date": "2025-08-01",
+      "end_date": "2025-12-31",
+      "original_fees": 7999,
+      "discounted_fees": 3499,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"Arun Sir\",\"Puneet Sir\",\"Vishal Sir\"]",
+      "description": "Intensive Mains preparation focusing on Advanced Data Interpretation (DI), Machine Input-Output, and Essay.",
+      "features": "[\"Caselet DI and High-Order Arithmetic Mains Problems\",\"Descriptive Letter & Essay evaluation by banking experts\",\"Banking Awareness & Financial Economics monthly digest\"]",
+      "last_year_toppers": "[{\"name\":\"Sanjay Mittal\",\"rank\":\"Selected in SBI PO (Top 100)\",\"score\":\"Selected\"}]",
+      "success_rate": 89,
+      "vertical_id": "vert-banking",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-ssc-cgl",
+      "batch_name": "PW BRAHMASTRA SSC CGL BATCH",
+      "target_exam": "SSC CGL Tier 1 + Tier 2 (Income Tax, GST, ASO)",
+      "target_class": "Graduate",
+      "duration": "9 Months",
+      "start_date": "2025-05-01",
+      "end_date": "2026-02-15",
+      "original_fees": 8999,
+      "discounted_fees": 2999,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"Sushil Sir\",\"Sandeep Sir\",\"Bhrigendra Sir\",\"Shilpi Mam\"]",
+      "description": "Flagship SSC CGL foundation course covering Quantitative Aptitude, General Awareness, and Computer Module.",
+      "features": "[\"Tier 1 + Tier 2 integrated coaching with negative marking strategies\",\"Computer & Typing test orientation modules\",\"All India Live Mock Tests with rank leaderboard\"]",
+      "last_year_toppers": "[{\"name\":\"Gaurav Tewari\",\"rank\":\"AIR 02 SSC CGL\",\"score\":\"342/390 (Income Tax Inspector)\"},{\"name\":\"Pooja Rani\",\"rank\":\"AIR 11 SSC CGL\",\"score\":\"GST Inspector\"}]",
+      "success_rate": 90.2,
+      "vertical_id": "vert-sscraily",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-ssc-chsl",
+      "batch_name": "PW SURAKSHA SSC CHSL BATCH",
+      "target_exam": "SSC CHSL 10+2 (LDC, DEO, PA)",
+      "target_class": "12th Pass",
+      "duration": "6 Months",
+      "start_date": "2025-06-01",
+      "end_date": "2025-12-31",
+      "original_fees": 6999,
+      "discounted_fees": 2499,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"Sushil Sir\",\"Sandeep Sir\",\"Shilpi Mam\"]",
+      "description": "Targeted course for Class 12th pass students aiming for Central Govt Clerical and Postal posts.",
+      "features": "[\"Complete Tier 1 and Tier 2 descriptive syllabus\",\"Daily 200 vocabulary words and grammar shortcut rules\",\"Topic-wise sectional mock tests\"]",
+      "last_year_toppers": "[{\"name\":\"Vikas Meena\",\"rank\":\"AIR 18 SSC CHSL\",\"score\":\"DEO Selected\"}]",
+      "success_rate": 91,
+      "vertical_id": "vert-sscraily",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-ca-foundation",
+      "batch_name": "PW SAMPURNA CA FOUNDATION",
+      "target_exam": "ICAI CA Foundation (Nov 2025 / May 2026)",
+      "target_class": "12th Commerce / 12th Pass",
+      "duration": "6 Months",
+      "start_date": "2025-06-15",
+      "end_date": "2025-11-30",
+      "original_fees": 11999,
+      "discounted_fees": 4999,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online + Vidyapeeth",
+      "teacher_names": "[\"CA Nitin Goel Sir\",\"CA Jasmeet Singh Sir\",\"CA Deepika Rathi Mam\"]",
+      "description": "ICAI Chartered Accountancy entrance prep covering Accounting, Business Laws, Quantitative Aptitude & Economics.",
+      "features": "[\"RTP & MTP Solved Question Bank with model answer writing sheets\",\"Special non-maths student mathematical bridging sessions\",\"Case study law writing masterclass\"]",
+      "last_year_toppers": "[{\"name\":\"Kavya Jain\",\"rank\":\"AIR 03 CA Foundation\",\"score\":\"348/400\"}]",
+      "success_rate": 85,
+      "vertical_id": "vert-ca",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-ca-inter",
+      "batch_name": "PW SAMARTH CA INTERMEDIATE",
+      "target_exam": "ICAI CA Inter Both Groups (May/Nov 2026)",
+      "target_class": "CA Foundation Pass / Direct Entry Graduate",
+      "duration": "12 Months",
+      "start_date": "2025-05-10",
+      "end_date": "2026-05-30",
+      "original_fees": 24999,
+      "discounted_fees": 11999,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"CA Nitin Goel Sir\",\"CA Jasmeet Singh Sir\",\"CA Sunil Keswani Sir\"]",
+      "description": "Complete 6-paper coaching for CA Intermediate Group 1 & Group 2 with practical articleship placement guidance.",
+      "features": "[\"Chapter-wise ICAI Study Material mapping and Past 15 Exam Papers\",\"Taxation amendments and corporate law practical filings\",\"Articleship placement assistance cell with Big 4 networks\"]",
+      "last_year_toppers": "[{\"name\":\"Rishabh Agarwal\",\"rank\":\"AIR 07 CA Inter\",\"score\":\"542/800\"},{\"name\":\"Aditi Singhania\",\"rank\":\"AIR 01 CA Final\",\"score\":\"618/800\"}]",
+      "success_rate": 81.2,
+      "vertical_id": "vert-ca",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-cuet-ug",
+      "batch_name": "PW GURUKUL CUET UG BATCH",
+      "target_exam": "NTA CUET UG 2026 (SRCC, Hindu, DU, BHU, JNU)",
+      "target_class": "12th (Science / Commerce / Arts)",
+      "duration": "6 Months",
+      "start_date": "2025-11-01",
+      "end_date": "2026-05-31",
+      "original_fees": 9999,
+      "discounted_fees": 3499,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish / English",
+      "mode": "Online",
+      "teacher_names": "[\"PW Domain Masters Panel\",\"English & GT Specialists\"]",
+      "description": "Dual preparation for Class 12 Boards and 100-percentile in CUET UG Domain Subjects + General Test + English.",
+      "features": "[\"General Test (Quant, Reasoning, GK) daily speed quizzes\",\"Domain Subject NCERT Chapter-wise MCQ test platform matching NTA CBT\",\"Delhi University college admission & CSAS portal choice-filling support\"]",
+      "last_year_toppers": "[{\"name\":\"Aditi Singhania\",\"rank\":\"100%ile CUET Accounts & BST\",\"score\":\"SRCC Direct Admission\"},{\"name\":\"Prakhar Gupta\",\"rank\":\"100%ile Physics & Chem\",\"score\":\"Hindu College\"}]",
+      "success_rate": 95,
+      "vertical_id": "vert-commerce",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-cuet-pg",
+      "batch_name": "PW CUET PG MASTER SELECTION BATCH",
+      "target_exam": "CUET PG 2026 (MA, M.Sc, M.Com, MCA, LLM)",
+      "target_class": "Graduating Students",
+      "duration": "6 Months",
+      "start_date": "2025-09-01",
+      "end_date": "2026-03-31",
+      "original_fees": 8999,
+      "discounted_fees": 3999,
+      "scholarship_range": "25%-75%",
+      "language": "Hinglish",
+      "mode": "Online",
+      "teacher_names": "[\"PW PG Faculty Specialists\"]",
+      "description": "Postgraduate entrance preparation for admissions into top Central Universities (JNU, DU, BHU, Hyderabad).",
+      "features": "[\"Domain-specific deep conceptual lectures\",\"Full-length mock tests following NTA computer-based format\",\"Central University cutoff analysis and counseling guidance\"]",
+      "last_year_toppers": "[{\"name\":\"Ananya Verma\",\"rank\":\"AIR 03 CUET PG Economics\",\"score\":\"DSE Admission\"}]",
+      "success_rate": 91.5,
+      "vertical_id": "vert-cuetpg",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-nda-shaurya",
+      "batch_name": "PW SHAURYA NDA BATCH",
+      "target_exam": "UPSC NDA & NA 1 & 2 2026",
+      "target_class": "11th / 12th / 12th Pass",
+      "duration": "1 Year",
+      "start_date": "2025-04-10",
+      "end_date": "2026-04-30",
+      "original_fees": 11999,
+      "discounted_fees": 4999,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online + Live",
+      "teacher_names": "[\"Col. Rajesh Kumar (Retd. SSB GTO)\",\"Mayank Sir\",\"Mohit Sir\"]",
+      "description": "Comprehensive preparation for NDA Written Exam + 5-Day SSB Interview by retired Armed Forces officers.",
+      "features": "[\"Mathematics 120 Questions speed solving formulas\",\"General Ability Test (GAT) English + Science + GK mastery\",\"SSB Psychological Testing & GTO Ground Task simulation masterclasses\"]",
+      "last_year_toppers": "[{\"name\":\"Cadet Saurabh Singh\",\"rank\":\"AIR 14 NDA\",\"score\":\"NDA Khadakwasla Selected\"},{\"name\":\"Cadet Priya Kumari\",\"rank\":\"AIR 22 NDA (Girls)\",\"score\":\"Indian Navy\"}]",
+      "success_rate": 88.5,
+      "vertical_id": "vert-defence",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-cds-shakti",
+      "batch_name": "PW SHAKTI CDS BATCH",
+      "target_exam": "UPSC CDS (IMA, OTA, AFA, INA)",
+      "target_class": "Graduate",
+      "duration": "8 Months",
+      "start_date": "2025-05-15",
+      "end_date": "2026-02-15",
+      "original_fees": 10999,
+      "discounted_fees": 4499,
+      "scholarship_range": "25%-75%",
+      "language": "English + Hindi",
+      "mode": "Online",
+      "teacher_names": "[\"Col. Rajesh Kumar\",\"Mayank Sir\"]",
+      "description": "Commissioned Officer preparation for Indian Military Academy and Officers Training Academy.",
+      "features": "[\"Elementary Mathematics, English & General Knowledge modules\",\"SSB Conference round personal guidance and PIQ form review\",\"Daily current affairs and strategic security discussions\"]",
+      "last_year_toppers": "[{\"name\":\"Capt. Aman Rawat\",\"rank\":\"AIR 07 CDS (IMA)\",\"score\":\"IMA Dehradun\"}]",
+      "success_rate": 87,
+      "vertical_id": "vert-defence",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-ctet-target",
+      "batch_name": "PW CTET TARGET 135+ BATCH",
+      "target_exam": "CTET Paper 1 & Paper 2 (KVS, DSSSB, NVS)",
+      "target_class": "B.Ed / D.El.Ed Qualified",
+      "duration": "6 Months",
+      "start_date": "2025-06-01",
+      "end_date": "2025-12-31",
+      "original_fees": 7999,
+      "discounted_fees": 2499,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi + English",
+      "mode": "Online",
+      "teacher_names": "[\"Teaching Wallah Master Panel\"]",
+      "description": "Targeted course for scoring 135+ marks in Central Teacher Eligibility Test Paper 1 & 2.",
+      "features": "[\"Child Development & Pedagogy (CDP) 30/30 Blueprint\",\"NCERT Subject-Wise Content and Pedagogical Problem Solving\",\"Previous 10 Years CTET Question Bank with detailed explanations\"]",
+      "last_year_toppers": "[{\"name\":\"Sunita Sharma\",\"rank\":\"141/150 Marks in CTET\",\"score\":\"State Topper\"}]",
+      "success_rate": 93.5,
+      "vertical_id": "vert-teaching",
+      "is_active": 1
+    },
+    {
+      "batch_id": "pw-supertet-vijay",
+      "batch_name": "PW VIJAY UP SUPER TET BATCH",
+      "target_exam": "State Primary Teacher Recruitment (Super TET)",
+      "target_class": "CTET / UPTET Qualified",
+      "duration": "6 Months",
+      "start_date": "2025-06-15",
+      "end_date": "2025-12-31",
+      "original_fees": 6999,
+      "discounted_fees": 2199,
+      "scholarship_range": "25%-75%",
+      "language": "Hindi",
+      "mode": "Online",
+      "teacher_names": "[\"Teaching Wallah Panel\"]",
+      "description": "Selection batch for 69,000+ Assistant Teacher government recruitment in Uttar Pradesh.",
+      "features": "[\"14 subjects covered with short notes and mnemonic tables\",\"General Hindi, Sanskrit, Math, Science & Current Affairs\",\"Weekly Full Syllabus OMR Simulation Tests\"]",
+      "last_year_toppers": "[{\"name\":\"Rajesh Yadav\",\"rank\":\"128/150 in UP Super TET\",\"score\":\"Assistant Teacher Selected\"}]",
+      "success_rate": 92,
+      "vertical_id": "vert-teaching",
+      "is_active": 1
+    }
+  ],
+  "pw_batch_subjects": [
+    {
+      "id": "subj-pw-lakshya-jee-1",
+      "batch_id": "pw-lakshya-jee",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Alakh Pandey",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-lakshya-jee-2",
+      "batch_id": "pw-lakshya-jee",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "ABJ Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-lakshya-jee-3",
+      "batch_id": "pw-lakshya-jee",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Manoj Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-arjuna-jee-1",
+      "batch_id": "pw-arjuna-jee",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Alakh Pandey",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-arjuna-jee-2",
+      "batch_id": "pw-arjuna-jee",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "ABJ Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-arjuna-jee-3",
+      "batch_id": "pw-arjuna-jee",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Sachin Jakhar",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-lakshya-neet-1",
+      "batch_id": "pw-lakshya-neet",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Alakh Pandey",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-lakshya-neet-2",
+      "batch_id": "pw-lakshya-neet",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Tarun Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-lakshya-neet-3",
+      "batch_id": "pw-lakshya-neet",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Rabbani Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-yugen-neet-1",
+      "batch_id": "pw-yugen-neet",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Tarun Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-yugen-neet-2",
+      "batch_id": "pw-yugen-neet",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "MR Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-yugen-neet-3",
+      "batch_id": "pw-yugen-neet",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Pankaj Sijairya",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-pathanjali-neet-1",
+      "batch_id": "pw-pathanjali-neet",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Alakh Pandey",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-pathanjali-neet-2",
+      "batch_id": "pw-pathanjali-neet",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Tarun Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-pathanjali-neet-3",
+      "batch_id": "pw-pathanjali-neet",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "MR Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-udaan-foundation-1",
+      "batch_id": "pw-udaan-foundation",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Asif Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-udaan-foundation-2",
+      "batch_id": "pw-udaan-foundation",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Samridhi Mam",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-udaan-foundation-3",
+      "batch_id": "pw-udaan-foundation",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Sunil Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-pratham-foundation-1",
+      "batch_id": "pw-pratham-foundation",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Sunil Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-pratham-foundation-2",
+      "batch_id": "pw-pratham-foundation",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Ritika Mam",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-pratham-foundation-3",
+      "batch_id": "pw-pratham-foundation",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Akash Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-gate-batch-1",
+      "batch_id": "pw-gate-batch",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Pankaj Shukla Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-gate-batch-2",
+      "batch_id": "pw-gate-batch",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Chandan Gupta Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-gate-batch-3",
+      "batch_id": "pw-gate-batch",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Vishvadeep Gothi Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-upsc-sampoorna-1",
+      "batch_id": "pw-upsc-sampoorna",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Sumit Rewri Sir (OnlyIAS)",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-upsc-sampoorna-2",
+      "batch_id": "pw-upsc-sampoorna",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Dr. Sudhir Sharma",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-upsc-sampoorna-3",
+      "batch_id": "pw-upsc-sampoorna",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Dipendra Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-upsc-foundation-1",
+      "batch_id": "pw-upsc-foundation",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Sumit Rewri Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-upsc-foundation-2",
+      "batch_id": "pw-upsc-foundation",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "OnlyIAS Faculty Team",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-upsc-foundation-3",
+      "batch_id": "pw-upsc-foundation",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Sumit Rewri Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-bank-foundation-1",
+      "batch_id": "pw-bank-foundation",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Arun Singh Rawat Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-bank-foundation-2",
+      "batch_id": "pw-bank-foundation",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Puneet Kumar Sharma Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-bank-foundation-3",
+      "batch_id": "pw-bank-foundation",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Vishal Parihar Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-bank-mains-1",
+      "batch_id": "pw-bank-mains",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Arun Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-bank-mains-2",
+      "batch_id": "pw-bank-mains",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Puneet Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-bank-mains-3",
+      "batch_id": "pw-bank-mains",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Vishal Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-ssc-cgl-1",
+      "batch_id": "pw-ssc-cgl",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Sushil Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-ssc-cgl-2",
+      "batch_id": "pw-ssc-cgl",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Sandeep Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-ssc-cgl-3",
+      "batch_id": "pw-ssc-cgl",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Bhrigendra Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-ssc-chsl-1",
+      "batch_id": "pw-ssc-chsl",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Sushil Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-ssc-chsl-2",
+      "batch_id": "pw-ssc-chsl",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Sandeep Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-ssc-chsl-3",
+      "batch_id": "pw-ssc-chsl",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Shilpi Mam",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-ca-foundation-1",
+      "batch_id": "pw-ca-foundation",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "CA Nitin Goel Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-ca-foundation-2",
+      "batch_id": "pw-ca-foundation",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "CA Jasmeet Singh Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-ca-foundation-3",
+      "batch_id": "pw-ca-foundation",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "CA Deepika Rathi Mam",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-ca-inter-1",
+      "batch_id": "pw-ca-inter",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "CA Nitin Goel Sir",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-ca-inter-2",
+      "batch_id": "pw-ca-inter",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "CA Jasmeet Singh Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-ca-inter-3",
+      "batch_id": "pw-ca-inter",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "CA Sunil Keswani Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-cuet-ug-1",
+      "batch_id": "pw-cuet-ug",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "PW Domain Masters Panel",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-cuet-ug-2",
+      "batch_id": "pw-cuet-ug",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "English & GT Specialists",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-cuet-ug-3",
+      "batch_id": "pw-cuet-ug",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "PW Domain Masters Panel",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-cuet-pg-1",
+      "batch_id": "pw-cuet-pg",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "PW PG Faculty Specialists",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-cuet-pg-2",
+      "batch_id": "pw-cuet-pg",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "PW PG Faculty Specialists",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-cuet-pg-3",
+      "batch_id": "pw-cuet-pg",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "PW PG Faculty Specialists",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-nda-shaurya-1",
+      "batch_id": "pw-nda-shaurya",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Col. Rajesh Kumar (Retd. SSB GTO)",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-nda-shaurya-2",
+      "batch_id": "pw-nda-shaurya",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Mayank Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-nda-shaurya-3",
+      "batch_id": "pw-nda-shaurya",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Mohit Sir",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-cds-shakti-1",
+      "batch_id": "pw-cds-shakti",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Col. Rajesh Kumar",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-cds-shakti-2",
+      "batch_id": "pw-cds-shakti",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Mayank Sir",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-cds-shakti-3",
+      "batch_id": "pw-cds-shakti",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Col. Rajesh Kumar",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-ctet-target-1",
+      "batch_id": "pw-ctet-target",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Teaching Wallah Master Panel",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-ctet-target-2",
+      "batch_id": "pw-ctet-target",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Teaching Wallah Master Panel",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-ctet-target-3",
+      "batch_id": "pw-ctet-target",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Teaching Wallah Master Panel",
+      "total_lectures": 160,
+      "total_hours": 240
+    },
+    {
+      "id": "subj-pw-supertet-vijay-1",
+      "batch_id": "pw-supertet-vijay",
+      "subject_name": "Core Theory & Problem Solving",
+      "teacher_name": "Teaching Wallah Panel",
+      "total_lectures": 120,
+      "total_hours": 180
+    },
+    {
+      "id": "subj-pw-supertet-vijay-2",
+      "batch_id": "pw-supertet-vijay",
+      "subject_name": "Advanced Concept Drill",
+      "teacher_name": "Teaching Wallah Panel",
+      "total_lectures": 140,
+      "total_hours": 210
+    },
+    {
+      "id": "subj-pw-supertet-vijay-3",
+      "batch_id": "pw-supertet-vijay",
+      "subject_name": "Previous Years Question Review",
+      "teacher_name": "Teaching Wallah Panel",
+      "total_lectures": 160,
+      "total_hours": 240
+    }
+  ],
+  "pw_batch_features": [],
+  "pw_competitor_mapping": [
+    {
+      "id": "map-pw-lakshya-jee",
+      "vertical_id": "vert-iitjee",
+      "pw_batch_id": "pw-lakshya-jee",
+      "comparison_notes": "PW LAKSHYA BATCH (JEE) features ₹6499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-arjuna-jee",
+      "vertical_id": "vert-iitjee",
+      "pw_batch_id": "pw-arjuna-jee",
+      "comparison_notes": "PW ARJUNA BATCH (JEE) features ₹12000 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-lakshya-neet",
+      "vertical_id": "vert-neet",
+      "pw_batch_id": "pw-lakshya-neet",
+      "comparison_notes": "PW LAKSHYA BATCH (NEET) features ₹6499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-yugen-neet",
+      "vertical_id": "vert-neet",
+      "pw_batch_id": "pw-yugen-neet",
+      "comparison_notes": "PW YUGEN BATCH (NEET) features ₹7999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-pathanjali-neet",
+      "vertical_id": "vert-neet",
+      "pw_batch_id": "pw-pathanjali-neet",
+      "comparison_notes": "PW PATHANJALI BATCH (NEET Dropper) features ₹5999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-udaan-foundation",
+      "vertical_id": "vert-foundation",
+      "pw_batch_id": "pw-udaan-foundation",
+      "comparison_notes": "PW UDAAN BATCH (Class 10th) features ₹4499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-pratham-foundation",
+      "vertical_id": "vert-prefoundation",
+      "pw_batch_id": "pw-pratham-foundation",
+      "comparison_notes": "PW PRATHAM BATCH (Olympiads / NTSE) features ₹3999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-gate-batch",
+      "vertical_id": "vert-gate",
+      "pw_batch_id": "pw-gate-batch",
+      "comparison_notes": "PW PW GATE PARAKRAM BATCH features ₹5499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-upsc-sampoorna",
+      "vertical_id": "vert-upsc",
+      "pw_batch_id": "pw-upsc-sampoorna",
+      "comparison_notes": "PW PW UPSC SAMPOORNA BATCH features ₹7999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-upsc-foundation",
+      "vertical_id": "vert-upsc",
+      "pw_batch_id": "pw-upsc-foundation",
+      "comparison_notes": "PW PW UPSC PRARAMBH FOUNDATION features ₹14999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-bank-foundation",
+      "vertical_id": "vert-banking",
+      "pw_batch_id": "pw-bank-foundation",
+      "comparison_notes": "PW PW BANK FOUNDATION BATCH features ₹3999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-bank-mains",
+      "vertical_id": "vert-banking",
+      "pw_batch_id": "pw-bank-mains",
+      "comparison_notes": "PW PW BANK MAINS & DESCRIPTIVE SPECIAL features ₹3499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-ssc-cgl",
+      "vertical_id": "vert-sscraily",
+      "pw_batch_id": "pw-ssc-cgl",
+      "comparison_notes": "PW PW BRAHMASTRA SSC CGL BATCH features ₹2999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-ssc-chsl",
+      "vertical_id": "vert-sscraily",
+      "pw_batch_id": "pw-ssc-chsl",
+      "comparison_notes": "PW PW SURAKSHA SSC CHSL BATCH features ₹2499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-ca-foundation",
+      "vertical_id": "vert-ca",
+      "pw_batch_id": "pw-ca-foundation",
+      "comparison_notes": "PW PW SAMPURNA CA FOUNDATION features ₹4999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-ca-inter",
+      "vertical_id": "vert-ca",
+      "pw_batch_id": "pw-ca-inter",
+      "comparison_notes": "PW PW SAMARTH CA INTERMEDIATE features ₹11999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-cuet-ug",
+      "vertical_id": "vert-commerce",
+      "pw_batch_id": "pw-cuet-ug",
+      "comparison_notes": "PW PW GURUKUL CUET UG BATCH features ₹3499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-cuet-pg",
+      "vertical_id": "vert-cuetpg",
+      "pw_batch_id": "pw-cuet-pg",
+      "comparison_notes": "PW PW CUET PG MASTER SELECTION BATCH features ₹3999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-nda-shaurya",
+      "vertical_id": "vert-defence",
+      "pw_batch_id": "pw-nda-shaurya",
+      "comparison_notes": "PW PW SHAURYA NDA BATCH features ₹4999 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-cds-shakti",
+      "vertical_id": "vert-defence",
+      "pw_batch_id": "pw-cds-shakti",
+      "comparison_notes": "PW PW SHAKTI CDS BATCH features ₹4499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-ctet-target",
+      "vertical_id": "vert-teaching",
+      "pw_batch_id": "pw-ctet-target",
+      "comparison_notes": "PW PW CTET TARGET 135+ BATCH features ₹2499 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    },
+    {
+      "id": "map-pw-supertet-vijay",
+      "vertical_id": "vert-teaching",
+      "pw_batch_id": "pw-supertet-vijay",
+      "comparison_notes": "PW PW VIJAY UP SUPER TET BATCH features ₹2199 pricing with high batch sizes (500-1000). Our institute offers smaller cohorts (30-40) with personalized doubt resolution."
+    }
+  ],
+  "pw_scholarship_tests": [
+    {
+      "test_id": "pwsat-national",
+      "test_name": "PWSAT (PW Scholarship Admission Test)",
+      "eligibility": "Class 8th, 9th, 10th, 11th, 12th & 12th Pass Droppers",
+      "discount_range": "25% to 75% Fee Waiver",
+      "valid_duration": "1 Year from Test Date",
+      "test_pattern": "Online 60-Minute MCQ Test (Physics, Chemistry, Maths/Bio & Mental Aptitude)",
+      "how_to_apply": "Register on PW App/Website for free. Take test online from home or at nearest PW Vidyapeeth offline center."
+    }
+  ],
+  "students": [
+    {
+      "id": "std-1787552370090",
+      "student_name": "Aarav Sharma",
+      "parent_name": "Ramesh Sharma",
+      "phone": "",
+      "current_class": "11",
+      "board": "CBSE",
+      "stream": "PCM",
+      "target_exam": "JEE Main & Advanced 2027",
+      "previous_prep": "Class 10 CBSE NCERT 92%",
+      "strong_subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "weak_subjects": [
+        "Chemistry"
+      ],
+      "preferred_language": "Hinglish",
+      "timeline": "2 Years",
+      "recommended_vertical_id": "vert-gate",
+      "top_fit_score": 92,
+      "created_at": "2026-08-24T06:19:30.090Z"
+    },
+    {
+      "id": "std-1787552438602",
+      "student_name": "Aarav Sharma",
+      "parent_name": "Ramesh Sharma",
+      "phone": "+91 98765 43210",
+      "current_class": "11",
+      "board": "CBSE",
+      "stream": "PCM",
+      "target_exam": "JEE Main & Advanced 2027",
+      "previous_prep": "Class 10 CBSE NCERT 92% + Basic Foundation",
+      "strong_subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "weak_subjects": [
+        "Chemistry"
+      ],
+      "preferred_language": "Hinglish",
+      "timeline": "2 Years",
+      "recommended_vertical_id": "vert-gate",
+      "top_fit_score": 92,
+      "created_at": "2026-08-24T06:20:38.602Z"
+    }
+  ]
+}
